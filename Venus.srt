@@ -1,0 +1,27 @@
+1
+00:00:00,300 --> 00:00:03,800
+On Venus, a day lasts longer than a year.
+
+2
+00:00:04,300 --> 00:00:07,500
+Watch Venus turn against the distant stars.
+
+3
+00:00:08,000 --> 00:00:12,100
+One full spin takes about two hundred and forty-three Earth days.
+
+4
+00:00:12,700 --> 00:00:17,600
+But one trip around the Sun takes only two hundred and twenty-five.
+
+5
+00:00:18,200 --> 00:00:21,400
+The year ends before Venus finishes turning.
+
+6
+00:00:22,000 --> 00:00:25,500
+That spin is what astronomers call a sidereal day.
+
+7
+00:00:26,000 --> 00:00:30,600
+From sunrise to sunrise, a solar day lasts about a hundred and seventeen Earth days.

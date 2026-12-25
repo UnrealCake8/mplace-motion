@@ -1,0 +1,42 @@
+{
+  "name": "mplace-motion",
+  "version": "1.0.0",
+  "description": "MPlace Motion | Cinematic science shorts",
+  "scripts": {
+    "test": "tsc --noEmit && tsx src/check.ts",
+    "start": "remotion studio src/index.tsx",
+    "render": "tsx src/render.ts",
+    "verify": "tsx src/check.ts --verify",
+    "subtitles": "tsx src/check.ts --subtitles",
+    "browser": "remotion render src/index.tsx Venus out/Venus.mp4 --concurrency=1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UnrealCake8/mplace-motion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/UnrealCake8/mplace-motion/issues"
+  },
+  "homepage": "https://github.com/UnrealCake8/mplace-motion#readme",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/three": "^4.0.551",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.188.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "three": "^0.188.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3"
+  }
+}
