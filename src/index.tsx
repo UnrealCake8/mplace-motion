@@ -1,4 +1,4 @@
-import React, { useState, useLayoutEffect, Suspense } from "react";
+import React, { useState, useLayoutEffect } from "react";
 import {
   AbsoluteFill,
   Audio,
@@ -100,9 +100,7 @@ function Plate() {
         position={[-4, 3, 2 + Math.sin(t)]}
         intensity={4}
       />
-      <Suspense fallback={null}>
-        <Globe map={e.texture} time={t} radius={1 + 0.07 * Math.sin(t * 0.7)} />
-      </Suspense>
+      <Globe map={e.texture} time={t} radius={1 + 0.07 * Math.sin(t * 0.7)} />
     </ThreeCanvas>
   );
 }
