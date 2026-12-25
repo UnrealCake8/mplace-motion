@@ -38,7 +38,7 @@ if (process.argv.length > 2) {
     e.effects.map((_, i) => "[s" + i + "]").join("") +
     "amix=inputs=" +
     (1 + e.effects.length) +
-    ":normalize=0,apad";
+    ":normalize=0,volume=22dB,alimiter=limit=0.79:level=false:latency=true,apad";
   const ff = spawn(
     "ffmpeg",
     [

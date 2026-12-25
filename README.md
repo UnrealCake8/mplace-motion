@@ -22,7 +22,7 @@ Open **Venus** in Remotion Studio to scrub the timeline. **GlobePlate** is an in
 | npm run subtitles | Updates Venus.srt from the narration transcript. |
 | npm run verify | Checks the native master's streams, frame rate, frame count and duration. |
 
-Both video paths call the same frame function. The native path uses Skia in Node to avoid browser screenshot overhead. Chromium and Skia may differ slightly in text rendering and antialiasing. The separate WebGL plate can be rendered with `npx remotion render src/index.tsx GlobePlate out/globe.mp4 --gl=swangle`.
+Both video paths call the same frame function. The native path uses Skia in Node to avoid browser screenshot overhead. The native master applies 22 dB of gain and a peak limiter for these quiet stems. Recheck loudness if changing the recordings. Studio and the browser export use the unmastered mix. Chromium and Skia may differ slightly in text rendering and antialiasing. The separate WebGL plate can be rendered with `npx remotion render src/index.tsx GlobePlate out/globe.mp4 --gl=swangle`.
 
 ## Make another episode
 
